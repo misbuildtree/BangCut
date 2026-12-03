@@ -54,5 +54,7 @@ BangCut은 가정용·상업용 구분 없이 누구나 완전히 무료로 사�
       https://github.com/BtbN/FFmpeg-Builds
     빌드 옵션과 출처는 resources/ffmpeg/SOURCE.txt, 라이선스 원문은
     resources/ffmpeg/LICENSE.txt 에 있습니다.
+  - Material Symbols 아이콘 (Google) — Apache License 2.0
+    https://github.com/google/material-design-icons
   - 효과·전환 미리보기 샘플 사진 2장 — Wikimedia Commons의 퍼블릭 도메인
     (CC0) 사진을 줄여서 사용했습니다.
